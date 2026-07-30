@@ -1,0 +1,5 @@
+sku,lead_time_mean,lead_time_std,moq,case_pack,on_hand,on_order
+ALPHA-1,14,4,50,12,100,0
+ALPHA-1,14,4,50,12,100,0
+BETA-2,-5,2,10,1,20,0
+DELTA-4,10,2,2.5,6,-3,0

@@ -1,0 +1,7 @@
+sku,lead_time_mean,lead_time_std,moq,case_pack,on_hand,on_order
+WIDGET-BLUE,14,4,100,12,150,0
+WIDGET-RED,14,4,50,12,400,0
+GADGET-XL,21,,10,1,4,0
+GIZMO-MINI,30,10,50,10,60,50
+CABLE-2M,7,0,20,20,80,0
+NEWTHING-01,14,4,20,1,30,0
